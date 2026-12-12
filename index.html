@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PING - Todoist on WhatsApp | A concept by Suhani Jadhav</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0A0A0A;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.55;padding:28px 20px;max-width:640px;margin:0 auto}
+.badge{display:inline-block;border:1px solid #E44332;color:#E44332;border-radius:20px;padding:4px 12px;font-size:11px;letter-spacing:2px;font-weight:700}
+.sub{color:#888;font-size:12px;margin-top:8px}
+.disc{color:#666;font-size:11px;text-align:right;margin-top:10px}
+h1{font-size:68px;letter-spacing:-2px;margin-top:26px;font-weight:800}
+.red{color:#E44332;font-size:20px;font-weight:800}
+.promise{color:#bbb;font-size:16px;margin-top:8px}
+.rule{border:none;border-top:1px solid #E44332;margin:26px 0}
+h3{font-size:12px;letter-spacing:2px;color:#E44332;margin-bottom:10px}
+p{color:#ccc;font-size:15px}
+.chat{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.b{max-width:82%;padding:10px 14px;border-radius:16px;font-size:14px}
+.bot{background:#1c1c1c;color:#ddd;border:1px solid #333;align-self:flex-start;border-bottom-left-radius:4px}
+.usr{background:#E44332;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.cols h4{color:#fff;font-size:13px;letter-spacing:1px;border-top:2px solid #E44332;padding-top:8px;margin-bottom:6px}
+.cols p{color:#999;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#141414;border:1px solid #2a2a2a;border-radius:14px;padding:16px}
+.ph{color:#E44332;font-size:10px;letter-spacing:2px;font-weight:700}
+.card h5{color:#fff;font-size:16px;margin:6px 0}
+.card p{color:#999;font-size:13px}
+.met{color:#777;font-size:12px;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.two h4{color:#fff;font-size:14px;margin-bottom:8px}
+.two li{color:#999;font-size:13px;margin-left:16px;margin-bottom:6px}
+footer{margin-top:34px;border-top:1px solid #222;padding-top:16px;color:#888;font-size:13px}
+footer a{color:#E44332;text-decoration:none}
+@media(max-width:420px){.grid,.two{grid-template-columns:1fr}h1{font-size:54px}}
+</style>
+</head>
+<body>
+<span class="badge">PRODUCT CONCEPT</span>
+<div class="sub">Doist, idea 1</div>
+<div class="disc">A concept by Suhani Jadhav<br>Not a real Doist feature. Not affiliated with Doist or Todoist.</div>
+<h1>PING</h1>
+<div class="red">Todoist on WhatsApp</div>
+<p class="promise">Your to-do list, where your conversations already live.</p>
+<hr class="rule">
+<h3>HOW IT WORKS</h3>
+<p>Every morning, PING messages your day's tasks. Reply "done with the edit" and it's checked off in Todoist. Text "add invoice follow-up Friday" and it lands in your list. It reads meetings, birthdays and events, and reminds you in chat. No new app to open.</p>
+<h3>A DAY WITH PING</h3>
+<div class="chat">
+<div class="b bot">3 tasks today. Client edit due at 6.</div>
+<div class="b usr">done with the edit</div>
+<div class="b bot">Marked done. 2 left.</div>
+<div class="b usr">add invoice follow-up Friday</div>
+<div class="b bot">Added for Friday.</div>
+<div class="b bot">Mom's birthday tomorrow. Want a prep list?</div>
+</div>
+<hr class="rule">
+<div class="cols">
+<div><h4>PROBLEM</h4><p>People abandon to-do apps because opening one more app is friction.</p></div>
+<div><h4>USER VALUE</h4><p>Tasks handled inside the chat you already open dozens of times a day.</p></div>
+<div><h4>BUSINESS IMPACT</h4><p>Chat completions lift daily habit, retention and Pro upgrades.</p></div>
+</div>
+<hr class="rule">
+<h3>HOW I'D ROLL IT OUT</h3>
+<div class="grid">
+<div class="card"><div class="ph">PHASE 1</div><h5>Daily brief</h5><p>Read-only morning message with the day's tasks.</p><div class="met">How I'd know: open and reply rate</div></div>
+<div class="card"><div class="ph">PHASE 2</div><h5>Done in chat</h5><p>Replies mark tasks complete in Todoist.</p><div class="met">How I'd know: % of tasks completed from chat</div></div>
+<div class="card"><div class="ph">PHASE 3</div><h5>Capture anywhere</h5><p>Plain-language messages create tasks with natural language dates.</p><div class="met">How I'd know: tasks created via chat vs app</div></div>
+<div class="card"><div class="ph">PHASE 4</div><h5>Events &amp; reminders</h5><p>Connects calendar, birthdays and meetings.</p><div class="met">How I'd know: retention of users with 3+ recurring reminders</div></div>
+</div>
+<hr class="rule">
+<h3>WHY IT WORKS</h3>
+<p>The data and the behavior already exist. Todoist has natural language dates, recurring tasks, completion history and an API. PING just meets users where they already are.</p>
+<div class="two">
+<div><h4>What I'd have to solve</h4><ul><li>WhatsApp Business API limits and latency</li><li>Privacy of task data flowing through Meta</li><li>Keeping replies short so it never gets muted</li></ul></div>
+<div><h4>What I wouldn't build</h4><ul><li>No chatty personality</li><li>No social features or leaderboards</li><li>No separate new app</li></ul></div>
+</div>
+<footer>A concept by Suhani Jadhav, creative strategist moving into product management.<br>Portfolio: <a href="https://suhanijadhav14.github.io">suhanijadhav14.github.io</a></footer>
+</body>
+</html>
